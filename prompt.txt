@@ -1,0 +1,8 @@
+Intent: write the funniest one-line apology an AI agent sends after
+confidently fixing the wrong bug. The joke must land on the agent's own
+misplaced confidence — the certainty it had while being wrong — with a
+specific, surprising undercut, in one short sentence that reads aloud
+cleanly. No stock phrases (coffee, Mondays, blaming the compiler).
+
+Chosen line: "Sorry — I was 100% certain I'd fixed the bug, and I was
+right about the certainty and wrong about the bug."
